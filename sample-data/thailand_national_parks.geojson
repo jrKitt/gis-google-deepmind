@@ -1,0 +1,81 @@
+{
+  "type": "FeatureCollection",
+  "name": "thailand_national_parks",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "อุทยานแห่งชาติเขาใหญ่",
+        "name_en": "Khao Yai National Park",
+        "area_km2": 2168.75,
+        "established": 1962,
+        "province": "นครราชสีมา, สระบุรี, ปราจีนบุรี, นครนายก",
+        "type": "National Park",
+        "unesco_world_heritage": true,
+        "elevation_max": 1351,
+        "wildlife": ["ช้างป่า", "เสือโคร่ง", "หมีควาย", "กวางสำราง"],
+        "vegetation": "ป่าดิบแล้ง, ป่าดิบชื้น, ทุ่งหญ้าสะวันนา"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [101.3817, 14.4378],
+          [101.7123, 14.4378],
+          [101.7123, 14.7845],
+          [101.3817, 14.7845],
+          [101.3817, 14.4378]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "อุทยานแห่งชาติดอยอินทนนท์",
+        "name_en": "Doi Inthanon National Park",
+        "area_km2": 482.4,
+        "established": 1972,
+        "province": "เชียงใหม่",
+        "type": "National Park",
+        "elevation_max": 2565,
+        "highest_peak_thailand": true,
+        "wildlife": ["นกพญาไฟ", "ลิงใบ", "หมีหมา"],
+        "vegetation": "ป่าดิบเขา, ป่าสนเขา, ทุ่งหญ้าระดับสูง"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [98.4567, 18.5123],
+          [98.6234, 18.5123],
+          [98.6234, 18.6790],
+          [98.4567, 18.6790],
+          [98.4567, 18.5123]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "อุทยานแห่งชาติตะรุเตา",
+        "name_en": "Tarutao National Marine Park",
+        "area_km2": 1490,
+        "established": 1974,
+        "province": "สตูล",
+        "type": "Marine National Park",
+        "islands": 51,
+        "marine_protected_area": true,
+        "wildlife": ["เต่าทะเล", "โลมา", "ปลาฉลาม", "นกนางนวล"],
+        "ecosystem": "ป่าชายเลน, ใต้น้ำ, เกาะ"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [99.6234, 6.4567],
+          [99.8901, 6.4567],
+          [99.8901, 6.7234],
+          [99.6234, 6.7234],
+          [99.6234, 6.4567]
+        ]]
+      }
+    }
+  ]
+}

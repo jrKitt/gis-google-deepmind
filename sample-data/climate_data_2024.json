@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "source": "Thai Meteorological Department",
+    "period": "2024",
+    "region": "Central Thailand Agricultural Zone",
+    "coordinates": {
+      "center": { "lat": 14.2, "lng": 100.1 },
+      "bounds": {
+        "north": 15.0,
+        "south": 13.4,
+        "east": 101.2,
+        "west": 99.0
+      }
+    },
+    "stations": 15,
+    "coverage_area_km2": 12500
+  },
+  "annual_summary": {
+    "temperature": {
+      "average": 28.3,
+      "max_recorded": 42.1,
+      "min_recorded": 16.8,
+      "max_date": "2024-04-28",
+      "min_date": "2024-01-15",
+      "heat_wave_days": 67,
+      "unit": "celsius"
+    },
+    "rainfall": {
+      "annual_total": 1156,
+      "wet_season": 1038,
+      "dry_season": 118,
+      "wettest_month": "September",
+      "driest_month": "February",
+      "rainy_days": 89,
+      "unit": "mm"
+    },
+    "humidity": {
+      "average": 71,
+      "max": 95,
+      "min": 35,
+      "unit": "percentage"
+    },
+    "wind": {
+      "average_speed": 8.2,
+      "max_gust": 68.5,
+      "prevailing_direction": "Southwest",
+      "unit": "km/h"
+    }
+  },
+  "monthly_data": [
+    {
+      "month": "January",
+      "temperature": { "avg": 25.1, "max": 31.2, "min": 18.9 },
+      "rainfall": 12.3,
+      "humidity": 58,
+      "evaporation": 142,
+      "sunshine_hours": 268
+    },
+    {
+      "month": "February", 
+      "temperature": { "avg": 27.8, "max": 34.5, "min": 21.2 },
+      "rainfall": 8.7,
+      "humidity": 52,
+      "evaporation": 156,
+      "sunshine_hours": 245
+    },
+    {
+      "month": "March",
+      "temperature": { "avg": 30.2, "max": 37.8, "min": 23.6 },
+      "rainfall": 24.1,
+      "humidity": 61,
+      "evaporation": 178,
+      "sunshine_hours": 263
+    },
+    {
+      "month": "April",
+      "temperature": { "avg": 31.8, "max": 39.2, "min": 25.4 },
+      "rainfall": 67.8,
+      "humidity": 69,
+      "evaporation": 185,
+      "sunshine_hours": 234
+    },
+    {
+      "month": "May",
+      "temperature": { "avg": 30.5, "max": 36.7, "min": 25.8 },
+      "rainfall": 158.9,
+      "humidity": 76,
+      "evaporation": 165,
+      "sunshine_hours": 198
+    },
+    {
+      "month": "June",
+      "temperature": { "avg": 29.3, "max": 34.1, "min": 25.2 },
+      "rainfall": 142.6,
+      "humidity": 78,
+      "evaporation": 145,
+      "sunshine_hours": 156
+    },
+    {
+      "month": "July",
+      "temperature": { "avg": 28.9, "max": 33.6, "min": 24.8 },
+      "rainfall": 165.4,
+      "humidity": 81,
+      "evaporation": 138,
+      "sunshine_hours": 142
+    },
+    {
+      "month": "August",
+      "temperature": { "avg": 28.7, "max": 33.2, "min": 24.9 },
+      "rainfall": 187.3,
+      "humidity": 82,
+      "evaporation": 135,
+      "sunshine_hours": 148
+    },
+    {
+      "month": "September",
+      "temperature": { "avg": 28.2, "max": 32.8, "min": 24.1 },
+      "rainfall": 234.7,
+      "humidity": 85,
+      "evaporation": 122,
+      "sunshine_hours": 134
+    },
+    {
+      "month": "October",
+      "temperature": { "avg": 27.8, "max": 32.1, "min": 23.5 },
+      "rainfall": 89.4,
+      "humidity": 78,
+      "evaporation": 128,
+      "sunshine_hours": 189
+    },
+    {
+      "month": "November",
+      "temperature": { "avg": 26.3, "max": 30.9, "min": 21.8 },
+      "rainfall": 45.2,
+      "humidity": 68,
+      "evaporation": 134,
+      "sunshine_hours": 234
+    },
+    {
+      "month": "December",
+      "temperature": { "avg": 24.8, "max": 29.6, "min": 19.4 },
+      "rainfall": 19.6,
+      "humidity": 61,
+      "evaporation": 138,
+      "sunshine_hours": 256
+    }
+  ],
+  "extreme_events": [
+    {
+      "date": "2024-04-28",
+      "type": "heat_wave",
+      "temperature": 42.1,
+      "duration_days": 5,
+      "affected_provinces": ["สุพรรณบุรี", "นครปฐม", "กาญจนบุรี"]
+    },
+    {
+      "date": "2024-09-15",
+      "type": "heavy_rainfall",
+      "rainfall_24h": 156.8,
+      "affected_area": "ลุ่มน้ำท่าจีน",
+      "flood_level": "moderate"
+    },
+    {
+      "date": "2024-02-10",
+      "type": "drought",
+      "duration_days": 45,
+      "rainfall_deficit": 68,
+      "affected_crops": ["ข้าวโพด", "อ้อย", "มันสำปะหลัง"]
+    }
+  ],
+  "agricultural_impact": {
+    "rice": {
+      "yield_change": -12.3,
+      "affected_area_percent": 28,
+      "main_issues": ["ขาดน้ำช่วงปลูก", "น้ำท่วมช่วงเก็บเกี่ยว"]
+    },
+    "sugarcane": {
+      "yield_change": 8.7,
+      "affected_area_percent": 15,
+      "main_issues": ["ความร้อนสูงช่วงเจริญเติบโต"]
+    },
+    "cassava": {
+      "yield_change": -3.2,
+      "affected_area_percent": 22,
+      "main_issues": ["ฝนน้อยช่วงต้นฤดู"]
+    },
+    "corn": {
+      "yield_change": 2.1,
+      "affected_area_percent": 18,
+      "main_issues": ["การระบาดของแมลงศัตรูพืช"]
+    }
+  }
+}

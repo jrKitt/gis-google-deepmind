@@ -1,0 +1,29 @@
+{
+  "name": "gis-google-deepmind-tutorial",
+  "version": "1.0.0",
+  "description": "Google DeepMind (Gemini API) Tutorial Project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node test.js",
+    "gis": "node gis-analysis-demo.js",
+    "satellite": "node satellite-demo.js",
+    "advanced": "node advanced-examples.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7"
+  },
+  "keywords": [
+    "google",
+    "deepmind",
+    "gemini",
+    "ai",
+    "tutorial"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

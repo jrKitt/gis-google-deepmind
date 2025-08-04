@@ -1,0 +1,207 @@
+{
+  "survey_info": {
+    "title": "Land Use Survey - Eastern Economic Corridor (EEC)",
+    "date": "2024",
+    "authority": "Department of Land Development, Ministry of Agriculture",
+    "coverage": "Chonburi, Rayong, Chachoengsao Provinces",
+    "methodology": "Satellite imagery analysis + Ground truthing",
+    "total_area_km2": 13285,
+    "coordinate_system": "WGS84"
+  },
+  "land_use_classification": {
+    "urban_and_built_up": {
+      "area_km2": 1594.2,
+      "percentage": 12.0,
+      "subcategories": {
+        "residential": 856.7,
+        "commercial": 298.4,
+        "industrial": 312.8,
+        "transportation": 126.3
+      },
+      "growth_rate_annual": 3.8,
+      "major_developments": [
+        "U-Tapao Airport expansion",
+        "Eastern Aviation City",
+        "Industrial estates expansion"
+      ]
+    },
+    "agriculture": {
+      "area_km2": 6642.5,
+      "percentage": 50.0,
+      "subcategories": {
+        "rice_paddy": 1593.0,
+        "fruit_orchards": 2120.8,
+        "rubber_plantation": 1594.2,
+        "cassava": 797.1,
+        "sugarcane": 398.5,
+        "aquaculture": 138.9
+      },
+      "productivity": {
+        "high": 35,
+        "medium": 45,
+        "low": 20
+      },
+      "irrigation_coverage": 42
+    },
+    "forest": {
+      "area_km2": 3057.5,
+      "percentage": 23.0,
+      "subcategories": {
+        "natural_forest": 1858.5,
+        "planted_forest": 797.1,
+        "mangrove": 265.7,
+        "bamboo": 136.2
+      },
+      "conservation_status": {
+        "protected_area": 1594.2,
+        "economic_forest": 1463.3
+      },
+      "forest_cover_change": -2.3
+    },
+    "water_bodies": {
+      "area_km2": 663.5,
+      "percentage": 5.0,
+      "subcategories": {
+        "rivers": 198.7,
+        "reservoirs": 265.4,
+        "ponds": 132.7,
+        "coastal_water": 66.7
+      },
+      "water_quality": {
+        "good": 60,
+        "moderate": 30,
+        "poor": 10
+      }
+    },
+    "other": {
+      "area_km2": 1327.3,
+      "percentage": 10.0,
+      "subcategories": {
+        "bare_land": 531.4,
+        "rock_outcrop": 265.7,
+        "wetland": 398.5,
+        "sand_beach": 131.7
+      }
+    }
+  },
+  "land_use_change_analysis": {
+    "period": "2019-2024",
+    "major_changes": [
+      {
+        "from": "agriculture",
+        "to": "urban_and_built_up",
+        "area_converted_km2": 318.6,
+        "primary_driver": "Industrial development",
+        "provinces_affected": ["Chonburi", "Rayong"]
+      },
+      {
+        "from": "forest",
+        "to": "agriculture", 
+        "area_converted_km2": 159.3,
+        "primary_driver": "Agricultural expansion",
+        "provinces_affected": ["Chachoengsao"]
+      },
+      {
+        "from": "agriculture",
+        "to": "aquaculture",
+        "area_converted_km2": 79.7,
+        "primary_driver": "Shrimp farming expansion",
+        "provinces_affected": ["Chonburi", "Rayong"]
+      }
+    ],
+    "trends": {
+      "urbanization_rate": 3.8,
+      "agricultural_intensification": 2.1,
+      "forest_loss_rate": -2.3,
+      "infrastructure_expansion": 4.2
+    }
+  },
+  "environmental_concerns": [
+    {
+      "issue": "Water pollution",
+      "affected_area_km2": 531.4,
+      "severity": "high",
+      "sources": ["Industrial discharge", "Agricultural runoff"],
+      "water_bodies_affected": ["Map Ta Phut area", "Bang Pakong River"]
+    },
+    {
+      "issue": "Air quality degradation",
+      "affected_area_km2": 796.8,
+      "severity": "moderate",
+      "sources": ["Industrial emissions", "Vehicle emissions"],
+      "health_impact": "Respiratory issues in urban areas"
+    },
+    {
+      "issue": "Coastal erosion",
+      "affected_coastline_km": 45.2,
+      "severity": "moderate",
+      "causes": ["Sea level rise", "Coastal development"],
+      "infrastructure_at_risk": "Port facilities, tourism facilities"
+    },
+    {
+      "issue": "Habitat fragmentation",
+      "affected_area_km2": 1062.8,
+      "severity": "high",
+      "causes": ["Road construction", "Urban expansion"],
+      "species_impact": "Reduced wildlife corridor connectivity"
+    }
+  ],
+  "economic_zones": [
+    {
+      "name": "Eastern Economic Corridor (EEC)",
+      "area_km2": 13285,
+      "target_industries": [
+        "Automotive",
+        "Electronics",
+        "Petrochemicals",
+        "Aviation",
+        "Tourism"
+      ],
+      "investment_value_billion_baht": 1500,
+      "job_creation_target": 100000,
+      "infrastructure_projects": [
+        "High-speed rail",
+        "Deep-sea port expansion",
+        "Smart city development"
+      ]
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Urban Planning",
+      "priority": "high",
+      "actions": [
+        "Implement smart growth policies",
+        "Preserve green corridors",
+        "Develop sustainable transportation"
+      ]
+    },
+    {
+      "category": "Environmental Protection",
+      "priority": "high",
+      "actions": [
+        "Strengthen environmental monitoring",
+        "Establish buffer zones around industrial areas",
+        "Restore degraded ecosystems"
+      ]
+    },
+    {
+      "category": "Agricultural Sustainability",
+      "priority": "medium",
+      "actions": [
+        "Promote precision agriculture",
+        "Support organic farming transition",
+        "Improve water use efficiency"
+      ]
+    },
+    {
+      "category": "Climate Adaptation",
+      "priority": "high",
+      "actions": [
+        "Develop flood management systems",
+        "Create climate-resilient infrastructure",
+        "Implement early warning systems"
+      ]
+    }
+  ]
+}
